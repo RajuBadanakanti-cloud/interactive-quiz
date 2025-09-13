@@ -1,0 +1,261 @@
+/************************** MOBILE DEVICE ********************************************************  */
+.bg-quiz-review-container{
+    min-height:100vh;
+    background-image:linear-gradient(to top,#1C2E4C,  #95d8f7);
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    margin-top:40px;
+}
+/* card  */
+.quiz-review-card-container{
+    min-height:50vh;
+    background:linear-gradient(135deg, #74a0dc 0%, #004275 100%);
+    width:90%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border:0px solid;
+    border-radius:10px;
+    padding-top:10px;
+    padding-bottom:30px;
+}
+/*   SUCESS REVIEW >>>>>>>>>>>>>  */
+.quiz-pass-view-container{
+    min-height:40vh;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    padding:10px;
+    text-align: center;
+}
+/* Success - img */
+.quiz-winner-trophy-img{
+    height:160px;
+    width:260px;
+    margin:0;
+    margin-bottom:5px;
+}
+.quiz-review-success-para{
+    font-family:Roboto;    
+    font-size:16px;
+    font-weight:bold;
+    color:#0ff557;
+    margin:0;
+}
+
+.quiz-review-score-text{
+    width:95%;
+    font-family:Roboto;
+    font-size:24px;
+    font-weight:bold;
+    color:#ced8e2;
+    margin:0;
+    margin-top:10px;
+}
+.quiz-review-score-status-text{
+    font-family:Roboto;    
+    font-size:14px;
+    font-weight:500;
+    color:#0c073b;
+    margin:0;
+    margin-top:10px;
+}
+
+/*   FAILURE REVIEW  >>>>>>>> */
+.quiz-failure-view-container{
+    min-height:30vh;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    text-align:center;
+}
+/* Failure Img */
+.quiz-failure-img{
+    width:70%;
+    margin:0;
+    margin-bottom:5px;
+}
+.quiz-review-failure-para{
+    font-family:Roboto;    
+    font-size:18px;
+    font-weight:bold;
+    color:#b80a0a;
+    margin:0;
+}
+
+.quiz-review-score-text{
+    width:90%;
+    font-family:Roboto;
+    font-size:24px;
+    font-weight:bold;
+    color:#ced8e2;
+    margin:0;
+    margin-top:10px;
+}
+.quiz-review-score-status-text{
+    font-family:Roboto;
+    font-size:14px;
+    font-weight:500;
+    color:#1f1652;
+    margin:0;
+    margin-top:10px;
+}
+/* Success and Failure Back to home Button */
+
+.back-to-home-button{
+    height:35px;
+    width:100px;
+    background-color:#132995;
+    border:none;
+    border-radius:4px;
+    color:#ffffff;
+    outline: none;
+    cursor: pointer;
+    font-size:12px;
+    font-family:Roboto;
+    margin-top:20px;
+    transition: background-color 0.3ms ease;
+}
+.back-to-home-button:hover{
+    background-color:#0f2073;
+}
+.back-to-home-button:focus{
+    border:1px solid #ffffff;
+}
+
+/*************************** MOEDIUM/LARGE DEVICES **********************************************************  */
+@media screen  and (min-width:760px) {
+    .bg-quiz-review-container{
+    min-height:100vh;
+    background-image:linear-gradient(to top,#1C2E4C,  #95d8f7);
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    margin-top:90px;
+}
+/* card  */
+.quiz-review-card-container{
+    min-height:60vh;
+    background:linear-gradient(135deg, #74a0dc 0%, #004275 100%);
+    width:85%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border:0px solid;
+    border-radius:10px;
+    padding-top:20px;
+    padding-bottom:60px;
+}
+/*   SUCESS REVIEW >>>>>>>>>>>>>  */
+.quiz-pass-view-container{
+    min-height:60vh;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+}
+/* Success - img */
+.quiz-winner-trophy-img{
+    height:320px;
+    width:460px;
+    margin:0;
+    margin-bottom:5px;
+}
+.quiz-review-success-para{
+    font-family:Roboto;
+    font-size:20px;
+    font-weight:bold;
+    color:#0ff557;
+    margin:0;
+}
+
+.quiz-review-score-text{
+    font-family: Roboto;
+    font-size:30px;
+    font-weight:bold;
+    color:#0a78de;
+    margin:0;
+    margin-top:10px;
+}
+.quiz-review-score-status-text{
+    font-family: Roboto;
+    font-size:20px;
+    font-weight:500;
+    color:#0c073b;
+    margin:0;
+    margin-top:10px;
+}
+
+/*   FAILURE REVIEW  >>>>>>>> */
+.quiz-failure-view-container{
+    min-height:50vh;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+/* Failure Img */
+.quiz-failure-img{
+    width:40%;
+    margin:0;
+    margin-bottom:5px;
+}
+.quiz-review-failure-para{
+    font-family:Roboto;
+    font-size:20px;
+    font-weight:bold;
+    color:#b80a0a;
+    margin:0;
+}
+
+.quiz-review-score-text{
+    font-family:Roboto;
+    font-size:30px;
+    font-weight:bold;
+    color:#ced8e2;
+    margin:0;
+    margin-top:10px;
+}
+.quiz-review-score-status-text{
+    font-family:Roboto;
+    font-size:20px;
+    font-weight:500;
+    color:#1f1652;
+    margin:0;
+    margin-top:10px;
+}
+/* Success and Failure Back to home Button */
+.back-to-home-button{
+    height:40px;
+    width:120px;
+    border:none;
+    background-color:#132995;
+    border-radius:4px;
+    color:#ffffff;
+    outline: none;
+    cursor: pointer;
+    font-size:14px;
+    font-family:Roboto;
+    margin-top:20px;
+    transition: background-color 0.3ms ease;
+}
+.back-to-home-button:hover{
+    background-color:#0f2073;
+}
+.back-to-home-button:focus{
+    border:1px solid #ffffff;
+}
+
+}

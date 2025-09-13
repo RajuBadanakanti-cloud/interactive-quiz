@@ -1,0 +1,198 @@
+/* *********************** MOBILE DEVICE  **********************************************************/
+*body{
+    margin:0;
+}
+/* Home Background (BG) container */
+.bg-home-container{
+    height:100vh;
+    background-image:linear-gradient(to top,#1C2E4C,  #95d8f7);
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+}
+/* card  */
+.home-card-container{
+    min-height:50vh;
+    background: #042d4c ;
+    width:95%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border:0px solid;
+    border-radius:10px;
+    padding-top:10px;
+    padding-bottom:50px;
+    text-align:center;
+}
+.home-quiz-headig{
+    width:90%;
+    font-size:20px;
+    font-family:Roboto;
+    font-weight:bold;
+    color: #c8e8e8;
+    letter-spacing: 1px;
+    margin:0;
+}
+.home-headig-span{
+    font-family:Roboto;
+    font-size:20px;
+    font-weight:bold;
+    color: #feac08;
+}
+/* Home PNG */
+.home-website-logo{
+    width:60%;
+    margin:0;
+}
+/* START BUTTON */
+.home-quiz-start-button{
+    background-color:#0c386a;
+    height:45px;
+    width:120px;
+    font-family:Roboto;
+    color:#ffffff;
+    font-size:16px;
+    font-weight:bold;
+    border:none;
+    border-radius:5px;
+    outline:none;
+    cursor: pointer;
+    margin-top:30px;
+    box-shadow: 0 0 4px #0178ff, 0 0 8px #0178ff;
+    transition: background-color 0.3 ease;
+}
+.home-quiz-start-button:hover{
+    background-color:#1732b6 ;
+
+}
+/* WARNING NOTE CONTENT*/
+.home-warnings-container{
+    height:42px;
+    background-color:#d2e1f9;
+    border:none;
+    border-radius:6px;
+    margin-top:30px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:flex-start;
+    padding-left:20px;
+    padding-right:20px;
+    margin-left:10px;
+    margin-right:10px;
+
+}
+/* Warning PNG */
+.warning-image{
+    height:20px;
+    width:20px;
+}
+.warning-note{
+    color:#232202;
+    font-size:10px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left:5px;
+
+}
+
+/* *********************** MEDIUM/LARGE DEVICES  **********************************************************/
+@media screen and (min-width:760px) {
+    *body{
+    margin:0;
+}
+/* Home Background (BG) container */
+.bg-home-container{
+    height:100vh;
+    background-image:linear-gradient(to top,#1C2E4C,  #95d8f7);
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+
+}
+/* card */
+.home-card-container{
+    min-height:40vh;
+    background: #042d4c ;
+    width:80%;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    border:0px solid;
+    border-radius:10px;
+    padding-top:10px;
+    padding-bottom:50px;
+    text-align:center;
+}
+.home-quiz-headig{
+    width:80%;
+    font-family:Roboto;
+    font-size:24px;
+    font-weight:bold;
+    color: #c8e8e8;
+    letter-spacing: 1.6px;
+    margin:0;
+}
+.home-headig-span{
+    font-family:Roboto;
+    font-size:24px;
+    font-weight:bold;
+    color: #feac08;
+}
+/* Home PNG */
+.home-website-logo{
+    width:35%;
+    margin:0;
+}
+/* START BUTTON */
+.home-quiz-start-button{
+    background-color:#0c386a;
+    height:52px;
+    width:148px;
+    font-family:Roboto;
+    color:#ffffff;
+    font-size:20px;
+    font-weight:bold;
+    border:none;
+    border-radius:5px;
+    outline:none;
+    cursor: pointer;
+    margin-top:30px;
+    box-shadow: 0 0 4px #0178ff, 0 0 8px #0178ff;
+    transition: background-color 0.3 ease;
+}
+.home-quiz-start-button:hover{
+    background-color:#1732b6 ;
+}
+
+/* WARNING NOTE CONTENT */
+.home-warnings-container{
+    height:50px;
+    background-color:#d2e1f9;
+    border:none;
+    border-radius:10px;
+    margin-top:30px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:flex-start;
+    padding-left:30px;
+    padding-right:30px;
+
+}
+/* Worning PNG */
+.warning-image{
+    height:30px;
+    width:30px;
+}
+.warning-note{
+    color:#232202;
+    font-size:14px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left:10px;
+
+}
+}
